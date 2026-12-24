@@ -29,6 +29,52 @@ for (const [style, rows] of Object.entries(f.refs)) {
     if (Math.abs(m.refs[style][key] - h) > 8) m.refs[style][key] = h
   }
 }
+// Chromium may round a long list of sources differently depending on the
+// preceding nodes in the measurement document. An editor can preserve the
+// approved spacing for this exact baseline. Never replace the links or text.
+const digest = require('node:crypto')
+  .createHash('sha256')
+  .update(fs.readFileSync(path.join(built, 'book.pdf')))
+  .digest('hex')
+const lock = path.join(dir, 'reference-layout.json')
+if (fs.existsSync(lock)) {
+  const prior = json(lock)
+  assert.equal(prior.version, 1)
+  if (prior.base !== digest) {
+    console.warn('Изменилась базовая вёрстка. Интервалы у источников рассчитаны заново.')
+  } else {
+    const near = (measured, saved, tolerance) =>
+      Number.isFinite(measured) && Number.isFinite(saved) && Math.abs(measured - saved) <= tolerance
+    for (const [id, height] of Object.entries(prior.inline)) {
+      assert(Number.isSafeInteger(height) && near(m.refs.normal[id], height, 4), 'Высота списка ' + id)
+      m.refs.normal[id] = height
+    }
+    for (const [id, item] of Object.entries(prior.separate)) {
+      const current = m.room[id]?.ref
+      assert(
+        current &&
+          near(current.space, item.space, 0.125) &&
+          Number.isSafeInteger(item.h) &&
+          near(current.h, item.h, 128),
+        'Интервал у источников ' + id,
+      )
+      current.space = item.space
+      current.h = item.h
+    }
+    console.log('Восстановлены согласованные интервалы у источников')
+  }
+}
+out('reference-layout.json', {
+  version: 1,
+  base: digest,
+  inline: m.refs.normal,
+  separate: Object.fromEntries(
+    Object.entries(m.room)
+      .filter(([, v]) => v.ref)
+      .map(([k, v]) => [k, v.ref]),
+  ),
+})
+
 out('bookdata.json', d)
 const E = require(path.join(__dirname, 'compact.js'))(d),
   p = E.compile(json(path.join(__dirname, 'recommended.json')))

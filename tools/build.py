@@ -138,6 +138,7 @@ def build(source, working):
     )
     report = {
         "pages": {"A4": n, "B5": b["pages"]},
+        "reference_layout": read(compact / "reference-layout.json"),
         "topics": b["chapters"],
         "questions": b["questions"],
         "calculators": b["resets"],
