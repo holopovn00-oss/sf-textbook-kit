@@ -1,0 +1,41 @@
+/* Текстовая обложка при отсутствии готовой иллюстрации. */
+.cover {
+  padding: 58px var(--paper-margins);
+  background: var(--toc-paper);
+  color: var(--text-ink);
+}
+.cover header {
+  height: 72px;
+  border-top: 2px solid var(--text-ink);
+  display: flex;
+  align-items: center;
+  font: 655 19px Golos;
+}
+.cover header img {
+  width: 164px;
+}
+.cover main {
+  margin-top: var(--cover-topGap);
+}
+.cover h1 {
+  font:
+    742 var(--cover-titleSize)/1.02 Flex,
+    Golos;
+  letter-spacing: -0.044em;
+  color: var(--text-accent);
+  text-wrap: balance;
+}
+.cover p {
+  font: 500 var(--cover-subtitleSize)/1.25 Golos;
+  margin-top: 32px;
+  max-width: 545px;
+  text-wrap: balance;
+}
+.cover:after {
+  content: '';
+  position: absolute;
+  bottom: 58px;
+  left: var(--paper-margins);
+  right: var(--paper-margins);
+  border-bottom: 2px solid var(--text-ink);
+}

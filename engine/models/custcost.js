@@ -1,0 +1,10 @@
+var a=number("a",1,100000000,2);var b=number("b",0,100000,2);var c=number("c",0,2,3);var d=number("d",0,500,0);var e=number("e",0,100000,2);var f=number("f",-20,60,2);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var yr=12*b+a*c/100,m=a,t=0;for(var i=0;i<10;i++){t+=12*b+m*c/100;m*=1+f/100;}if(t+d*e>=1e9||100*yr/a>=1e9)return bad;
+if(out==="x")return fmt((yr),2);
+if(out==="y")return fmt((100*yr/a),3);
+if(out==="z")return fmt((d*e),2);
+if(out==="u")return fmt((t),2);
+if(out==="v")return fmt((t+d*e),2);
+if(out==="w")return fmt((12*b),2);
+return bad;

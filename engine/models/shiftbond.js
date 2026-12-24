@@ -1,0 +1,10 @@
+var a=number("a",1,999999,2);var b=number("b",1,500,2);var c=number("c",0,100,2);var d=number("d",1,12,0);var e=number("e",0.25,30,2);var f=number("f",-10,10,2);
+if(!isFinite(a+b+c+d+e+f))return bad;
+if(d!==1&&d!==2&&d!==4&&d!==12||Math.round(d*e)!==d*e)return bad;var pc=a*b/100,cp=a*c/(100*d),nn=Math.round(e*d),lo=-0.9,hi=5,j=0;function price(y){var f=1+y/d,p=a;for(var i=0;i<nn;i++)p=(p+cp)/f;return p;}if(price(lo)<pc||price(hi)>pc)return bad;for(j=0;j<68;j++){var mid=(lo+hi)/2;if(price(mid)>pc)lo=mid;else hi=mid;}var yld=(lo+hi)/2;var s=0,gg=1+yld/d;if(gg+f/(100*d)<=0)return bad;for(j=1;j<=nn;j++)s+=(j/d)*cp/Math.pow(gg,j);s+=e*a/Math.pow(gg,nn);var mac=s/pc,mod=mac/gg,pt=price(yld+f/100);
+if(out==="x")return fmt((yld*100),3);
+if(out==="y")return fmt((mac),3);
+if(out==="z")return fmt((mod),3);
+if(out==="u")return fmt((pc*(1-mod*f/100)),2);
+if(out==="v")return fmt((pt),2);
+if(out==="w")return fmt((pt-pc),2);
+return bad;

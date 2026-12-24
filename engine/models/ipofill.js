@@ -1,0 +1,10 @@
+var a=number("a",1,10000000,2);var b=number("b",1,100,2);var c=number("c",0.01,100000,2);var d=number("d",0,100000,2);var e=number("e",0,5,2);var f=number("f",1,10000,0);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var q=Math.floor(Math.round(a*10000)/(Math.round(c*b*10000)*f))*f,v=q*c,fee=v*e/100,n=q*(d-c)-fee;if(Math.abs(n)>=1e9)return bad;
+if(out==="x")return fmt((100/b),2);
+if(out==="y")return fmt((q),0);
+if(out==="z")return fmt((v),2);
+if(out==="u")return fmt((fee),2);
+if(out==="v")return fmt((n),2);
+if(out==="w")return fmt((100*n/a),3);
+return bad;

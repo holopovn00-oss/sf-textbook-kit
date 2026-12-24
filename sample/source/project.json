@@ -1,0 +1,147 @@
+{
+  "format": 1,
+  "slug": "sample",
+  "title": "Квалифин",
+  "subtitle": "Учебник для подготовки к квалификационному экзамену",
+  "publisher": "SF Education",
+  "cover": "cover.png",
+  "brand": "sf",
+  "edition": "proof",
+  "program": "program.json",
+  "contents": [
+    [
+      1
+    ]
+  ],
+  "chapters": [
+    {
+      "id": "1.1",
+      "pages": [
+        {
+          "file": "pages/01.ru",
+          "slot": 1
+        },
+        {
+          "file": "pages/02.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/03.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/04.ru",
+          "slot": 4
+        },
+        {
+          "file": "pages/05.ru",
+          "slot": 3
+        },
+        {
+          "file": "pages/06.ru",
+          "slot": 3
+        },
+        {
+          "file": "pages/07.ru",
+          "slot": 4
+        },
+        {
+          "file": "pages/08.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/09.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/10.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/11.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/12.ru",
+          "slot": 5
+        },
+        {
+          "file": "pages/13.ru",
+          "slot": 4
+        },
+        {
+          "file": "pages/14.ru",
+          "slot": 7
+        },
+        {
+          "file": "pages/15.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/16.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/17.ru",
+          "slot": 6
+        },
+        {
+          "file": "pages/18.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/19.ru",
+          "slot": 4
+        },
+        {
+          "file": "pages/20.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/21.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/22.ru",
+          "slot": 2
+        },
+        {
+          "file": "pages/23.ru",
+          "slot": 8
+        },
+        {
+          "file": "pages/24.ru",
+          "slot": 9
+        },
+        {
+          "file": "pages/25.ru",
+          "slot": 10
+        },
+        {
+          "file": "pages/26.ru",
+          "slot": 11
+        }
+      ],
+      "quiz": 23,
+      "answers": [
+        [
+          "Право голоса",
+          "А"
+        ],
+        [
+          "Заёмные акции",
+          "В"
+        ],
+        [
+          "Чистая доходность",
+          "Б"
+        ]
+      ],
+      "references": "links.json",
+      "tools": "forms.json",
+      "illustrations": "drawings.json"
+    }
+  ],
+  "preface": [],
+  "sample": true
+}

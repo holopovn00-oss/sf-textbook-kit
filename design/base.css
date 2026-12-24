@@ -1,0 +1,73 @@
+@page {
+  size: 510pt 722.25pt;
+  margin: 0;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+body {
+  width: var(--paper-canvasWidth);
+  color: #16181c;
+  font:
+    400 17px/1.34 Golos,
+    sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+  font-kerning: normal;
+  text-rendering: geometricPrecision;
+  font-synthesis: none;
+}
+h1,
+h2,
+h3,
+h4,
+figure,
+p,
+ol,
+ul,
+li,
+fieldset,
+legend {
+  padding: 0;
+  border: 0;
+  margin: 0;
+}
+article {
+  width: var(--paper-canvasWidth);
+  height: var(--paper-articleHeight);
+  position: relative;
+  break-after: page;
+  isolation: isolate;
+}
+article:last-child {
+  break-after: auto;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+b,
+strong {
+  font-weight: 640;
+}
+.topic.sf {
+  --acc: var(--text-accent);
+  --ink: var(--text-ink);
+  --mute: var(--text-muted);
+  --rule: var(--text-rule);
+  --tint: var(--text-tint);
+  --alt: var(--text-second);
+  --paper: var(--text-paper);
+  --title: var(--type-heading), Golos, FlexFull, GolosFull;
+  --body: var(--type-reading), GolosFull;
+  --num: var(--type-heading), Golos, FlexFull, GolosFull;
+}
+.publisher {
+  font-weight: 655;
+  color: var(--text-brand);
+}

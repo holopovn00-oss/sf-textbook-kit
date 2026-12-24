@@ -1,0 +1,10 @@
+var a=number("a",10000,10000000,2);var b=number("b",-20,45,2);var c=number("c",0,10,2);var d=number("d",0,50,2);var e=number("e",0,1,0);var f=number("f",0,1,0);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var before=a,now=a,high=a,m=0,s=0,vv=[25,-12,18,-6,22,-8,16,-10,20,-5];for(var j=0;j<10;j++){var rate=1+b/100;if(e)rate=1+vv[j]*b/1200;before*=rate;var g=now*rate,fee=g*c/100,base=now;if(f)base=high;var plus=Math.max(0,g-fee-base)*d/100;now=g-fee-plus;high=Math.max(high,now);m+=fee;s+=plus}if(before>1e9)return bad;
+if(out==="x")return fmt((before),2);
+if(out==="y")return fmt((now),2);
+if(out==="z")return fmt((m),2);
+if(out==="u")return fmt((s),2);
+if(out==="v")return fmt((m+s),2);
+if(out==="w")return fmt((before-now),2);
+return bad;

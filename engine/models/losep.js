@@ -1,0 +1,10 @@
+var a=number("a",0.01,20,2);var b=number("b",1,99999999,2);var c=number("c",1,30,0);
+if(!isFinite(a+b+c))return bad;
+var u=1-a/100,v=Math.pow(u,c);
+if(out==="x")return fmt((100*(1-Math.pow(u,3))),2);
+if(out==="y")return fmt((100*(1-Math.pow(u,5))),2);
+if(out==="z")return fmt((100*(1-Math.pow(u,7))),2);
+if(out==="u")return fmt((100*(1-Math.pow(u,10))),2);
+if(out==="v")return fmt((b*v),2);
+if(out==="w")return fmt((100*(1/v-1)),2);
+return bad;

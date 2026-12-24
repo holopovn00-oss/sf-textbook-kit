@@ -1,0 +1,10 @@
+var a=number("a",1,9999999,0);var b=number("b",5,20,0);var c=number("c",-50,100,2);var d=number("d",0,88000,0);var e=number("e",0,1,0);var f=number("f",0,1,0);
+if(!isFinite(a+b+c+d+e+f))return bad;
+if(d>Math.ceil(0.22*Math.min(a,400000)))return bad;var g1=1+c/100,fv=0,fvback=0,oldsum=0,wt=0;for(var i=1;i<=b;i++){var v1=a*Math.pow(g1,i);fv+=v1;fvback+=d*Math.pow(g1,(i-1)*e);if(i>3){oldsum+=v1;wt+=i*v1;}}var t1=function(x){return Math.round((15*Math.max(0,x)-2*Math.max(0,Math.min(2400000,x)))/100+1e-8);};var ld=f*Math.max(0,Math.min(oldsum-(b-3)*a,3000000*wt/oldsum)),tx=t1(fv-b*a-ld),tx2=t1(fv+fvback-b*(a+d)-30000000),ord=Math.round((fv-tx)*100)/100,net=Math.round((fv+fvback-tx2)*100)/100;if(net>=1000000000||ord>=1000000000)return bad;
+if(out==="x")return fmt((b*a),0);
+if(out==="y")return fmt((b*d),0);
+if(out==="z")return fmt((tx),0);
+if(out==="u")return fmt((ord),2);
+if(out==="v")return fmt((net),2);
+if(out==="w")return fmt((net-ord),2);
+return bad;

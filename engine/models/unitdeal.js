@@ -1,0 +1,10 @@
+var a=number("a",0.01,100000,2);var b=number("b",0.01,100000,2);var c=number("c",1,1000000,0);var d=number("d",0,99999999,2);var e=number("e",0,99999999,2);var f=number("f",0,99999999,2);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var spread=b-a,g=Math.abs(spread)*c,k=d+e+f;if(Math.max(g,k*c,100*k/a,Math.abs(100*spread/a))>=1e9)return bad;
+if(out==="x")return fmt((100*spread/a),3);
+if(out==="y")return fmt((g),2);
+if(out==="z")return fmt((k*c),2);
+if(out==="u")return fmt((g-k*c),2);
+if(out==="v")return fmt((k),2);
+if(out==="w")return fmt((100*k/a),3);
+return bad;

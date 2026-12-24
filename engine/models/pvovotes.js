@@ -1,0 +1,10 @@
+var a=number("a",1,50000000,0);var b=number("b",0,50000000,0);var c=number("c",0,50000000,0);
+if(!isFinite(a+b+c))return bad;
+var n=a-b;if(n<=0||c>n)return bad;var req=Math.ceil(3*n/4);
+if(out==="x")return fmt((n),0);
+if(out==="y")return fmt((100*c/n),2);
+if(out==="z")return fmt((Math.floor(n/2)+1),0);
+if(out==="u")return fmt((req),0);
+if(out==="v")return fmt((Math.ceil(9*n/10)),0);
+if(out==="w")return fmt((Math.max(req-c,0)),0);
+return bad;

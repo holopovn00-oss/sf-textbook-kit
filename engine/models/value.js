@@ -1,0 +1,11 @@
+a=number("safe",-100,1000,4);
+b=number("beta",-100,100,4);
+x=number("premium",-100,1000,4);
+d=cents("div",0.01);
+g=number("growth",-99.9999,1000,4);
+p=cents("quote",0);
+rate=a+b*x;
+if(out==="rate")return fmt(rate,2);
+if(!(rate-g>0.00000001))return bad;
+z=d/(rate-g);
+return fmt(out==="price"?z:z-p/100,2);

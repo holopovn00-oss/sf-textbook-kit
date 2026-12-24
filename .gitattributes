@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.ttf binary
+*.pdf binary
+*.png binary
+*.jpg binary
+*.csv text eol=lf
+*.ru text eol=lf

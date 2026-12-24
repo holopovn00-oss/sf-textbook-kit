@@ -1,0 +1,10 @@
+var a=number("a",0.01,99999999,2);var b=number("b",0,50,2);var c=number("c",1,120,0);
+if(!isFinite(a+b+c))return bad;
+var m1=1+b*c/1200,m2=Math.pow(1+b/1200,c),d1=Math.floor(1400/m1+1e-9),d2=Math.floor(1400/m2+1e-9);
+if(out==="x")return fmt((d1),0);
+if(out==="y")return fmt((Math.ceil(a/d1)),0);
+if(out==="z")return fmt((a*(m1-1)),2);
+if(out==="u")return fmt((d2),0);
+if(out==="v")return fmt((Math.ceil(a/d2)),0);
+if(out==="w")return fmt((a*(m2-1)),2);
+return bad;

@@ -1,0 +1,13 @@
+var a=number("a",1000,100000000,2);var b=number("b",0,200,2);var c=number("c",1,120,0);var d=number("d",0,100,2);var e=number("e",0,100,2);var f=number("f",0,100,2);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var i=b/1200,pay=1/c,avg=(1+1/c)/2,rate=0;if(i>0){pay=i/(1-Math.pow(1+i,-c));rate=pay*c-1;avg=rate/(c*i);}var inc=a*(100-d)/100*rate,loss=a*d*(100-e)/10000,tax=inc*f/100,net=inc-tax-loss,g=rate*(1-f/100),h=1-e/100;if(g+h<1e-10||inc>=1e9)return bad;
+if(out==="x")return fmt((inc),2);
+if(out==="y")return fmt((loss),2);
+if(out==="z")return fmt((tax),2);
+if(out==="u")return fmt((net),2);
+if(out==="v")return fmt((1200*net/(a*c)),2);
+if(out==="w")return fmt((100*g/(g+h)),2);
+if(out==="s")return fmt((a*pay),2);
+if(out==="t")return fmt((a*avg),2);
+if(out==="p")return fmt((1200*net/(a*avg*c)),2);
+return bad;

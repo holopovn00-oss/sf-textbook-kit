@@ -1,0 +1,10 @@
+var a=number("a",0,100000,0);var b=number("b",0,100000,0);var c=number("c",0,100000,0);var d=number("d",0,100000,0);var e=number("e",0,12,0);var f=number("f",0,100000,3);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var n=a+b+c+d,top=Math.min(a,3)+Math.min(b,3)+Math.min(c,3)+Math.min(d,3),bot=Number(a>0)+Number(b>0)+Number(c>0)+Number(d>0);if(e>top||e<bot||((n===0)!==(f===0)))return bad;
+if(out==="x")return fmt((n),0);
+if(out==="y")return fmt((n/4),2);
+if(out==="z")return fmt((Math.max(0,40-n)),0);
+if(out==="u")return fmt((12-e),0);
+if(out==="v")return fmt((Math.max(0,6-f)),3);
+if(out==="w")return fmt((Math.max(0,4-f)),3);
+return bad;

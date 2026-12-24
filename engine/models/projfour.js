@@ -1,0 +1,10 @@
+var a=number("a",1,99999999,2);var b=number("b",-50,100,3);var c=number("c",-99999999,99999999,2);var d=number("d",-99999999,99999999,2);var e=number("e",-99999999,99999999,2);var f=number("f",-99999999,99999999,2);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var m=1+b/100,flow=[c,d,e,f],plus=0,minus=a,T=0,k=0,ratio=0,area=0,irr=NaN,mirr=NaN;for(k=0;k<4;k++){ratio=Math.pow(m,-1-k);area+=ratio;if(flow[k]>0){plus+=flow[k]*ratio;T+=flow[k]*Math.pow(m,3-k);}else minus-=flow[k]*ratio;}if(plus>0)mirr=(Math.pow(T/minus,0.25)-1)*100;function surplus(z){return (c+(d+(e+f/z)/z)/z)/z-a;}var lo=.01,hi=11,mid=0;if(Math.min(c,d,e,f)>=0&&plus>0&&surplus(lo)>=0&&surplus(hi)<=0){for(k=0;k<70;k++){mid=(lo+hi)/2;if(surplus(mid)>0)lo=mid;else hi=mid;}irr=((lo+hi)/2-1)*100;}var v=plus-minus;
+if(out==="x")return fmt((a+v),2);
+if(out==="y")return fmt((v),2);
+if(out==="z")return fmt((irr),3);
+if(out==="u")return fmt((mirr),3);
+if(out==="v")return fmt((plus/minus),3);
+if(out==="w")return fmt((v/area),2);
+return bad;

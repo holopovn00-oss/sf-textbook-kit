@@ -1,0 +1,10 @@
+var a=number("a",1,5000000,2);var b=number("b",0,100,2);var c=number("c",10,100,2);var d=number("d",1,3650,0);var e=number("e",0,20,2);var f=number("f",0,2400000,0);
+if(!isFinite(a+b+c+d+e+f))return bad;
+if(b>0&&c<100)return bad;var z0=Math.round(a*100),pay=Math.round(z0*(100/c+b*d/36500)+0.000001),com=Math.round(z0*e/100+0.000001),net=pay-z0-com,gain=Math.max(net,0),tax=Math.floor((gain*13+Math.max(gain-240000000+100*f,0)*2+5000)/10000),left=net-tax*100;
+if(out==="x")return fmt((pay/100),2);
+if(out==="y")return fmt((com/100),2);
+if(out==="z")return fmt((net/100),2);
+if(out==="u")return fmt((tax),0);
+if(out==="v")return fmt((left/100),2);
+if(out==="w")return fmt((left*36500/(z0+com)/d),2);
+return bad;

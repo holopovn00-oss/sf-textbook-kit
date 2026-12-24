@@ -1,0 +1,10 @@
+var a=number("a",1,99999999,2);var b=number("b",0,36,2);var c=number("c",1,360,0);var d=number("d",1,2,0);var e=number("e",0,99999999,2);var f=number("f",1,360,0);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var i=b/1200,h=a/c,q=h,p=a,t=0,k=0,fee=0,pr=0,ex=0,ii=0,pp=0,ee=0,rr=0;if(i>0)q=a*i/(1-Math.pow(1+i,-c));while(k<c&&p>0.0000001){k++;fee=p*i;t+=fee;pr=h;if(d===1)pr=q-fee;if(pr>p||k===c)pr=p;ex=Math.min(e,p-pr);p=p-pr-ex;if(k===f){ii=fee;pp=pr;ee=ex;rr=p;}}if(k<f)return bad;
+if(out==="x")return fmt((ii),2);
+if(out==="y")return fmt((pp),2);
+if(out==="z")return fmt((ee),2);
+if(out==="u")return fmt((rr),2);
+if(out==="v")return fmt((k),0);
+if(out==="w")return fmt((t),2);
+return bad;

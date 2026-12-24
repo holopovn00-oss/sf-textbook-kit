@@ -1,0 +1,92 @@
+{
+  "Flex-475.ttf": {
+    "family": "Roboto Flex 475",
+    "version": "Version 3.200;gftools[0.9.32]",
+    "coverage": 375,
+    "sha256": "f0f392214222ce143beec73c268c638886fc12e2b6383347b0d53c3d15cc10d6"
+  },
+  "Flex-590.ttf": {
+    "family": "Roboto Flex 590",
+    "version": "Version 3.200;gftools[0.9.32]",
+    "coverage": 375,
+    "sha256": "2392273f8e82e288f4c64c24f39c1bdd77d31d1bce9c994f9592a3c52e21ee65"
+  },
+  "Flex-685.ttf": {
+    "family": "Roboto Flex 685",
+    "version": "Version 3.200;gftools[0.9.32]",
+    "coverage": 375,
+    "sha256": "143e4552444b66a258fb4b07ab4f3532ed604a83aa1470bb34a86f45ac659d58"
+  },
+  "Flex-742.ttf": {
+    "family": "Roboto Flex 742",
+    "version": "Version 3.200;gftools[0.9.32]",
+    "coverage": 375,
+    "sha256": "f41b4d32600867cb03296bdd1fed289324eaf684f225eece87339c11c5c9afd0"
+  },
+  "Golos-410.ttf": {
+    "family": "Golos Text 410",
+    "version": "Version 2.005",
+    "coverage": 392,
+    "sha256": "3471c522022c6bac8e0ee66bdbf0e572850fb48273c48f65997ec8334e1f0873"
+  },
+  "Golos-500.ttf": {
+    "family": "Golos Text 500",
+    "version": "Version 2.005",
+    "coverage": 392,
+    "sha256": "067dbeaf8096547420669287156afe0644cbe69cbafbcfa3956d0d9dd7a75f43"
+  },
+  "Golos-610.ttf": {
+    "family": "Golos Text 610",
+    "version": "Version 2.005",
+    "coverage": 392,
+    "sha256": "c5b0b07000507f9a413031a5ec1c65efa4f6db47780a021a11db2d0ddf83b359"
+  },
+  "Golos-655.ttf": {
+    "family": "Golos Text 655",
+    "version": "Version 2.005",
+    "coverage": 392,
+    "sha256": "d02708c8eea4abea330524bddd7eaeed701a09b109390029b3b76bc1f75b57e6"
+  },
+  "Golos-715.ttf": {
+    "family": "Golos Text 715",
+    "version": "Version 2.005",
+    "coverage": 392,
+    "sha256": "dca718b7e8d60658437acff6c424b645bcc91d1deb84e911450ea2b265b3f015"
+  },
+  "golostext.ttf": {
+    "family": "Golos Text",
+    "version": "Version 2.005",
+    "coverage": 566,
+    "sha256": "7beaf350d662e9304e61f0781d90ff340ed013c04b2e56607a160db444be2a4c"
+  },
+  "IBMPlexMono-Medium.ttf": {
+    "family": "IBM Plex Mono Medium",
+    "version": "Version 2.3",
+    "coverage": 930,
+    "sha256": "a9b4c49bb299e05b5f6c481e7fb5e78943d2793249a0c8874ab574a2d1ea6755"
+  },
+  "percent400.ttf": {
+    "family": "QF Ratio",
+    "version": "Version 1.0",
+    "coverage": 1,
+    "sha256": "4bda54e99f3875313b5b68cec698f8f0ed51dd7259e3479853af0a865b0ae625"
+  },
+  "percent500.ttf": {
+    "family": "QF Ratio",
+    "version": "Version 1.0",
+    "coverage": 1,
+    "sha256": "e8602eec0068f15c715e244e9995e41cfccdc2ec5a45b1e5115d33df9902b217"
+  },
+  "percent700.ttf": {
+    "family": "QF Ratio",
+    "version": "Version 1.0",
+    "coverage": 1,
+    "sha256": "b06a701ed0dcaba1c5740082b35118f212292a41449ef4de6c4e8f1687bdf4f9"
+  },
+  "robotoflex.ttf": {
+    "family": "Roboto Flex",
+    "version": "Version 3.200;gftools[0.9.32]",
+    "coverage": 826,
+    "sha256": "9b523f7d82593df0107173849ebb8c817471a1df4b4fb2c3cbf40cfd810c8281"
+  }
+}

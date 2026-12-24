@@ -1,0 +1,10 @@
+var a=number("a",0.01,99999999,2);var b=number("b",0,10,3);var c=number("c",0.01,99999999,2);var d=number("d",0,100,2);var e=number("e",-100,500,2);var f=number("f",0,5,2);
+if(!isFinite(a+b+c+d+e+f))return bad;
+var h=a*b,t=h*d/100,n=Math.floor(t/c+0.5000000001),g=n*c;
+if(out==="x")return fmt((t/c),2);
+if(out==="y")return fmt((n),0);
+if(out==="z")return fmt((t-g),2);
+if(out==="u")return fmt((h-g),2);
+if(out==="v")return fmt((h*e/100),2);
+if(out==="w")return fmt(((h-f*g)*e/100),2);
+return bad;
